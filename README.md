@@ -1,6 +1,22 @@
 
 # PawMatch - Pet Adoption SPA
 
+
+## Live Website
+
+The production version of PawMatch is deployed using GitHub Pages.
+
+Live Website:
+https://dondeash2025.github.io/ashlesha-donde-final-project-INFO-6150/
+
+GitHub Repository:
+https://github.com/dondeash2025/ashlesha-donde-final-project-INFO-6150
+
+The website is built using Vite and deployed automatically
+through GitHub Actions. The deployed application matches
+the submitted project source code.
+
+
 ## Project Overview
 
 PawMatch is a responsive pet adoption website built using React
