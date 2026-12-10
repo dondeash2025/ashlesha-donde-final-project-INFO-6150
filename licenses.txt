@@ -1,0 +1,34 @@
+
+PawMatch - Image Sources and Licenses
+====================================
+
+All photographs used in this project are sourced from Pexels
+and are used under the Pexels License.
+
+1. Milo - Dog
+-------------
+File: public/pets/milo.jpg
+Source: https://www.pexels.com/photo/curious-dog-at-outdoor-cafe-setting-39525065/
+License: Pexels License
+License URL: https://www.pexels.com/license/
+Modification: Resized to 533 x 800 pixels.
+
+2. Luna - Cat
+-------------
+File: public/pets/luna.jpg
+Source: https://images.pexels.com/photos/16476075/pexels-photo-16476075.jpeg
+License: Pexels License
+License URL: https://www.pexels.com/license/
+Modification: Resized to 533 x 800 pixels.
+
+3. Charlie - Golden Retriever
+-----------------------------
+File: public/pets/charlie.jpg
+Source: https://www.pexels.com/photo/portrait-of-a-golden-retriever-in-nature-30810890/
+License: Pexels License
+License URL: https://www.pexels.com/license/
+Modification: Resized to 800 x 533 pixels.
+
+All images have been resized to improve website loading
+performance while maintaining their original aspect ratios.
+The photographs are used for an educational React project.
